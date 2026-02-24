@@ -1,6 +1,9 @@
 import React, { useState } from 'react'
+  import { ToastContainer, toast } from 'react-toastify';
 
 const FormExample = () => {
+        const notify = () => toast("Your Data is Uploaded Successfully!");
+
     const [userName, SetUserName] = useState("")
 
     const [newUserDetails, SetNewUserDetails] = useState("")
@@ -14,11 +17,14 @@ const FormExample = () => {
     const userDetails=(e)=>{
         e.preventDefault();
         SetNewUserDetails(userName)
+        notify()
     }
   return (
     <section className='formSection'>
         {/* <h2>Hello, {userName}</h2> */}
         <h2>Hello, {newUserDetails}</h2>
+                <ToastContainer />
+
         {/* <br /> */}
         <div className='inputDiv'>
             <form onSubmit={userDetails}>
