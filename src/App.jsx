@@ -14,6 +14,12 @@ import FormEventsExample from './clickEvent/FormEventsExample'
 
 import Resize from './Chat'
 import FormExample from './FormExample';
+import SampleArray from './SampleArray';
+import TempLit from './TempLit';
+import UserPage from './UserPage';
+import Employee from './Employee';
+import Circuit from './Circuit';
+import MultiState from './MultiState';
 
 let a = "apple"
 let b = 'banana';
@@ -69,8 +75,13 @@ function App() {
 
           {/* <Resize /> */}
 
-          <FormExample />
-    
+          {/* <FormExample /> */}
+          {/* <SampleArray /> */}
+          {/* <TempLit /> */}
+          {/* <UserPage /> */}
+          {/* <Employee /> */}
+          {/* <Circuit /> */}
+          <MultiState />
 
         
 
